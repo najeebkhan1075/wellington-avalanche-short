@@ -1,0 +1,992 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.143
+ },
+ {
+  "word": "trains",
+  "start": 0.183,
+  "end": 0.434
+ },
+ {
+  "word": "survived",
+  "start": 0.474,
+  "end": 0.797
+ },
+ {
+  "word": "a",
+  "start": 0.837,
+  "end": 0.909
+ },
+ {
+  "word": "blizzard,",
+  "start": 0.949,
+  "end": 1.308
+ },
+ {
+  "word": "then",
+  "start": 1.348,
+  "end": 1.527
+ },
+ {
+  "word": "the",
+  "start": 1.567,
+  "end": 1.71
+ },
+ {
+  "word": "mountain",
+  "start": 1.75,
+  "end": 2.073
+ },
+ {
+  "word": "swept",
+  "start": 2.113,
+  "end": 2.328
+ },
+ {
+  "word": "them",
+  "start": 2.368,
+  "end": 2.547
+ },
+ {
+  "word": "away.",
+  "start": 2.587,
+  "end": 2.803
+ },
+ {
+  "word": "In",
+  "start": 2.803,
+  "end": 2.926
+ },
+ {
+  "word": "February",
+  "start": 2.966,
+  "end": 3.335
+ },
+ {
+  "word": "nineteen",
+  "start": 3.375,
+  "end": 3.744
+ },
+ {
+  "word": "ten,",
+  "start": 3.784,
+  "end": 3.989
+ },
+ {
+  "word": "Wellington,",
+  "start": 4.029,
+  "end": 4.521
+ },
+ {
+  "word": "Washington,",
+  "start": 4.561,
+  "end": 5.053
+ },
+ {
+  "word": "sat",
+  "start": 5.093,
+  "end": 5.257
+ },
+ {
+  "word": "below",
+  "start": 5.297,
+  "end": 5.543
+ },
+ {
+  "word": "Windy",
+  "start": 5.583,
+  "end": 5.829
+ },
+ {
+  "word": "Mountain",
+  "start": 5.869,
+  "end": 6.238
+ },
+ {
+  "word": "near",
+  "start": 6.278,
+  "end": 6.483
+ },
+ {
+  "word": "Stevens",
+  "start": 6.523,
+  "end": 6.852
+ },
+ {
+  "word": "Pass.",
+  "start": 6.892,
+  "end": 7.138
+ },
+ {
+  "word": "A",
+  "start": 7.138,
+  "end": 7.212
+ },
+ {
+  "word": "passenger",
+  "start": 7.252,
+  "end": 7.626
+ },
+ {
+  "word": "train",
+  "start": 7.666,
+  "end": 7.89
+ },
+ {
+  "word": "and",
+  "start": 7.93,
+  "end": 8.08
+ },
+ {
+  "word": "mail",
+  "start": 8.12,
+  "end": 8.306
+ },
+ {
+  "word": "train,",
+  "start": 8.346,
+  "end": 8.608
+ },
+ {
+  "word": "bound",
+  "start": 8.648,
+  "end": 8.872
+ },
+ {
+  "word": "for",
+  "start": 8.912,
+  "end": 9.061
+ },
+ {
+  "word": "Seattle,",
+  "start": 9.101,
+  "end": 9.438
+ },
+ {
+  "word": "were",
+  "start": 9.478,
+  "end": 9.665
+ },
+ {
+  "word": "trapped.",
+  "start": 9.705,
+  "end": 10.041
+ },
+ {
+  "word": "For",
+  "start": 10.041,
+  "end": 10.216
+ },
+ {
+  "word": "nine",
+  "start": 10.256,
+  "end": 10.475
+ },
+ {
+  "word": "days",
+  "start": 10.515,
+  "end": 10.735
+ },
+ {
+  "word": "snow",
+  "start": 10.775,
+  "end": 10.994
+ },
+ {
+  "word": "fell,",
+  "start": 11.034,
+  "end": 11.297
+ },
+ {
+  "word": "sometimes",
+  "start": 11.337,
+  "end": 11.775
+ },
+ {
+  "word": "a",
+  "start": 11.815,
+  "end": 11.903
+ },
+ {
+  "word": "foot",
+  "start": 11.943,
+  "end": 12.162
+ },
+ {
+  "word": "every",
+  "start": 12.202,
+  "end": 12.465
+ },
+ {
+  "word": "hour.",
+  "start": 12.505,
+  "end": 12.768
+ },
+ {
+  "word": "Rotary",
+  "start": 12.768,
+  "end": 13.089
+ },
+ {
+  "word": "plows",
+  "start": 13.129,
+  "end": 13.404
+ },
+ {
+  "word": "fought",
+  "start": 13.444,
+  "end": 13.765
+ },
+ {
+  "word": "drifts,",
+  "start": 13.805,
+  "end": 14.172
+ },
+ {
+  "word": "but",
+  "start": 14.212,
+  "end": 14.396
+ },
+ {
+  "word": "slides",
+  "start": 14.436,
+  "end": 14.757
+ },
+ {
+  "word": "blocked",
+  "start": 14.797,
+  "end": 15.164
+ },
+ {
+  "word": "track",
+  "start": 15.204,
+  "end": 15.479
+ },
+ {
+  "word": "ahead",
+  "start": 15.519,
+  "end": 15.794
+ },
+ {
+  "word": "and",
+  "start": 15.834,
+  "end": 16.018
+ },
+ {
+  "word": "behind.",
+  "start": 16.058,
+  "end": 16.425
+ },
+ {
+  "word": "Passengers",
+  "start": 16.425,
+  "end": 16.801
+ },
+ {
+  "word": "slept",
+  "start": 16.841,
+  "end": 17.046
+ },
+ {
+  "word": "aboard,",
+  "start": 17.086,
+  "end": 17.359
+ },
+ {
+  "word": "believing",
+  "start": 17.399,
+  "end": 17.741
+ },
+ {
+  "word": "the",
+  "start": 17.781,
+  "end": 17.917
+ },
+ {
+  "word": "siding",
+  "start": 17.957,
+  "end": 18.196
+ },
+ {
+  "word": "was",
+  "start": 18.236,
+  "end": 18.373
+ },
+ {
+  "word": "safest",
+  "start": 18.413,
+  "end": 18.652
+ },
+ {
+  "word": "on",
+  "start": 18.692,
+  "end": 18.795
+ },
+ {
+  "word": "the",
+  "start": 18.835,
+  "end": 18.971
+ },
+ {
+  "word": "mountain.",
+  "start": 19.011,
+  "end": 19.353
+ },
+ {
+  "word": "Luckily,",
+  "start": 19.353,
+  "end": 19.708
+ },
+ {
+  "word": "no",
+  "start": 19.748,
+  "end": 19.866
+ },
+ {
+  "word": "slide",
+  "start": 19.906,
+  "end": 20.142
+ },
+ {
+  "word": "had",
+  "start": 20.182,
+  "end": 20.34
+ },
+ {
+  "word": "reached",
+  "start": 20.38,
+  "end": 20.695
+ },
+ {
+  "word": "that",
+  "start": 20.735,
+  "end": 20.932
+ },
+ {
+  "word": "siding",
+  "start": 20.972,
+  "end": 21.248
+ },
+ {
+  "word": "in",
+  "start": 21.288,
+  "end": 21.406
+ },
+ {
+  "word": "seventeen",
+  "start": 21.446,
+  "end": 21.84
+ },
+ {
+  "word": "years.",
+  "start": 21.88,
+  "end": 22.156
+ },
+ {
+  "word": "Unluckily,",
+  "start": 22.156,
+  "end": 22.687
+ },
+ {
+  "word": "warm",
+  "start": 22.727,
+  "end": 22.969
+ },
+ {
+  "word": "rain",
+  "start": 23.009,
+  "end": 23.251
+ },
+ {
+  "word": "made",
+  "start": 23.291,
+  "end": 23.532
+ },
+ {
+  "word": "snow",
+  "start": 23.572,
+  "end": 23.814
+ },
+ {
+  "word": "heavy",
+  "start": 23.854,
+  "end": 24.144
+ },
+ {
+  "word": "and",
+  "start": 24.184,
+  "end": 24.377
+ },
+ {
+  "word": "weak.",
+  "start": 24.417,
+  "end": 24.707
+ },
+ {
+  "word": "Like",
+  "start": 24.707,
+  "end": 24.947
+ },
+ {
+  "word": "a",
+  "start": 24.987,
+  "end": 25.083
+ },
+ {
+  "word": "wet",
+  "start": 25.123,
+  "end": 25.315
+ },
+ {
+  "word": "blanket",
+  "start": 25.355,
+  "end": 25.738
+ },
+ {
+  "word": "on",
+  "start": 25.778,
+  "end": 25.922
+ },
+ {
+  "word": "a",
+  "start": 25.962,
+  "end": 26.058
+ },
+ {
+  "word": "steep",
+  "start": 26.098,
+  "end": 26.386
+ },
+ {
+  "word": "roof,",
+  "start": 26.426,
+  "end": 26.714
+ },
+ {
+  "word": "one",
+  "start": 26.754,
+  "end": 26.946
+ },
+ {
+  "word": "slab",
+  "start": 26.986,
+  "end": 27.225
+ },
+ {
+  "word": "waited",
+  "start": 27.265,
+  "end": 27.601
+ },
+ {
+  "word": "to",
+  "start": 27.641,
+  "end": 27.785
+ },
+ {
+  "word": "slip.",
+  "start": 27.825,
+  "end": 28.113
+ },
+ {
+  "word": "On",
+  "start": 28.113,
+  "end": 28.24
+ },
+ {
+  "word": "February",
+  "start": 28.28,
+  "end": 28.662
+ },
+ {
+  "word": "twenty-eighth,",
+  "start": 28.702,
+  "end": 29.339
+ },
+ {
+  "word": "rain",
+  "start": 29.379,
+  "end": 29.591
+ },
+ {
+  "word": "and",
+  "start": 29.631,
+  "end": 29.801
+ },
+ {
+  "word": "thunder",
+  "start": 29.841,
+  "end": 30.18
+ },
+ {
+  "word": "shook",
+  "start": 30.22,
+  "end": 30.475
+ },
+ {
+  "word": "sleeping",
+  "start": 30.515,
+  "end": 30.897
+ },
+ {
+  "word": "cars.",
+  "start": 30.937,
+  "end": 31.192
+ },
+ {
+  "word": "Just",
+  "start": 31.192,
+  "end": 31.504
+ },
+ {
+  "word": "after",
+  "start": 31.544,
+  "end": 31.92
+ },
+ {
+  "word": "one",
+  "start": 31.96,
+  "end": 32.21
+ },
+ {
+  "word": "a.m.",
+  "start": 32.25,
+  "end": 32.562
+ },
+ {
+  "word": "on",
+  "start": 32.562,
+  "end": 32.705
+ },
+ {
+  "word": "March",
+  "start": 32.745,
+  "end": 33.031
+ },
+ {
+  "word": "first,",
+  "start": 33.071,
+  "end": 33.404
+ },
+ {
+  "word": "the",
+  "start": 33.444,
+  "end": 33.634
+ },
+ {
+  "word": "slab",
+  "start": 33.674,
+  "end": 33.913
+ },
+ {
+  "word": "broke",
+  "start": 33.953,
+  "end": 34.238
+ },
+ {
+  "word": "loose.",
+  "start": 34.278,
+  "end": 34.611
+ },
+ {
+  "word": "It",
+  "start": 34.611,
+  "end": 34.727
+ },
+ {
+  "word": "threw",
+  "start": 34.767,
+  "end": 34.998
+ },
+ {
+  "word": "both",
+  "start": 35.038,
+  "end": 35.231
+ },
+ {
+  "word": "trains",
+  "start": 35.271,
+  "end": 35.541
+ },
+ {
+  "word": "one",
+  "start": 35.581,
+  "end": 35.735
+ },
+ {
+  "word": "hundred",
+  "start": 35.775,
+  "end": 36.084
+ },
+ {
+  "word": "fifty",
+  "start": 36.124,
+  "end": 36.355
+ },
+ {
+  "word": "feet",
+  "start": 36.395,
+  "end": 36.588
+ },
+ {
+  "word": "into",
+  "start": 36.628,
+  "end": 36.821
+ },
+ {
+  "word": "the",
+  "start": 36.861,
+  "end": 37.015
+ },
+ {
+  "word": "Tye",
+  "start": 37.055,
+  "end": 37.21
+ },
+ {
+  "word": "River",
+  "start": 37.25,
+  "end": 37.481
+ },
+ {
+  "word": "gorge.",
+  "start": 37.521,
+  "end": 37.791
+ },
+ {
+  "word": "Snow",
+  "start": 37.791,
+  "end": 38.007
+ },
+ {
+  "word": "and",
+  "start": 38.047,
+  "end": 38.219
+ },
+ {
+  "word": "debris",
+  "start": 38.259,
+  "end": 38.562
+ },
+ {
+  "word": "buried",
+  "start": 38.602,
+  "end": 38.904
+ },
+ {
+  "word": "them",
+  "start": 38.944,
+  "end": 39.16
+ },
+ {
+  "word": "forty",
+  "start": 39.2,
+  "end": 39.459
+ },
+ {
+  "word": "to",
+  "start": 39.499,
+  "end": 39.628
+ },
+ {
+  "word": "seventy",
+  "start": 39.668,
+  "end": 40.014
+ },
+ {
+  "word": "feet",
+  "start": 40.054,
+  "end": 40.269
+ },
+ {
+  "word": "deep.",
+  "start": 40.309,
+  "end": 40.568
+ },
+ {
+  "word": "Rescuers",
+  "start": 40.568,
+  "end": 40.933
+ },
+ {
+  "word": "dug",
+  "start": 40.973,
+  "end": 41.135
+ },
+ {
+  "word": "through",
+  "start": 41.175,
+  "end": 41.499
+ },
+ {
+  "word": "storm",
+  "start": 41.539,
+  "end": 41.782
+ },
+ {
+  "word": "and",
+  "start": 41.822,
+  "end": 41.984
+ },
+ {
+  "word": "pulled",
+  "start": 42.024,
+  "end": 42.307
+ },
+ {
+  "word": "twenty-three",
+  "start": 42.347,
+  "end": 42.874
+ },
+ {
+  "word": "people",
+  "start": 42.914,
+  "end": 43.197
+ },
+ {
+  "word": "out",
+  "start": 43.237,
+  "end": 43.399
+ },
+ {
+  "word": "alive.",
+  "start": 43.439,
+  "end": 43.723
+ },
+ {
+  "word": "Ninety-six",
+  "start": 43.723,
+  "end": 44.228
+ },
+ {
+  "word": "people",
+  "start": 44.268,
+  "end": 44.589
+ },
+ {
+  "word": "died,",
+  "start": 44.629,
+  "end": 44.905
+ },
+ {
+  "word": "in",
+  "start": 44.945,
+  "end": 45.082
+ },
+ {
+  "word": "America's",
+  "start": 45.122,
+  "end": 45.582
+ },
+ {
+  "word": "deadliest",
+  "start": 45.622,
+  "end": 46.081
+ },
+ {
+  "word": "avalanche.",
+  "start": 46.121,
+  "end": 46.626
+ },
+ {
+  "word": "The",
+  "start": 46.626,
+  "end": 46.799
+ },
+ {
+  "word": "railroad",
+  "start": 46.839,
+  "end": 47.228
+ },
+ {
+  "word": "built",
+  "start": 47.268,
+  "end": 47.528
+ },
+ {
+  "word": "concrete",
+  "start": 47.568,
+  "end": 47.957
+ },
+ {
+  "word": "snowsheds",
+  "start": 47.997,
+  "end": 48.43
+ },
+ {
+  "word": "and",
+  "start": 48.47,
+  "end": 48.643
+ },
+ {
+  "word": "renamed",
+  "start": 48.683,
+  "end": 49.029
+ },
+ {
+  "word": "the",
+  "start": 49.069,
+  "end": 49.242
+ },
+ {
+  "word": "town",
+  "start": 49.282,
+  "end": 49.499
+ },
+ {
+  "word": "Tye.",
+  "start": 49.539,
+  "end": 49.755
+ },
+ {
+  "word": "In",
+  "start": 49.755,
+  "end": 49.879
+ },
+ {
+  "word": "nineteen",
+  "start": 49.919,
+  "end": 50.289
+ },
+ {
+  "word": "twenty-nine,",
+  "start": 50.329,
+  "end": 50.865
+ },
+ {
+  "word": "a",
+  "start": 50.905,
+  "end": 50.987
+ },
+ {
+  "word": "new",
+  "start": 51.027,
+  "end": 51.192
+ },
+ {
+  "word": "Cascade",
+  "start": 51.232,
+  "end": 51.562
+ },
+ {
+  "word": "Tunnel",
+  "start": 51.602,
+  "end": 51.89
+ },
+ {
+  "word": "bypassed",
+  "start": 51.93,
+  "end": 52.301
+ },
+ {
+  "word": "the",
+  "start": 52.341,
+  "end": 52.506
+ },
+ {
+  "word": "slope.",
+  "start": 52.546,
+  "end": 52.834
+ },
+ {
+  "word": "Today",
+  "start": 52.834,
+  "end": 53.081
+ },
+ {
+  "word": "the",
+  "start": 53.121,
+  "end": 53.285
+ },
+ {
+  "word": "old",
+  "start": 53.325,
+  "end": 53.489
+ },
+ {
+  "word": "grade",
+  "start": 53.529,
+  "end": 53.776
+ },
+ {
+  "word": "is",
+  "start": 53.816,
+  "end": 53.939
+ },
+ {
+  "word": "the",
+  "start": 53.979,
+  "end": 54.143
+ },
+ {
+  "word": "Iron",
+  "start": 54.183,
+  "end": 54.389
+ },
+ {
+  "word": "Goat",
+  "start": 54.429,
+  "end": 54.634
+ },
+ {
+  "word": "Trail,",
+  "start": 54.674,
+  "end": 54.962
+ },
+ {
+  "word": "quiet",
+  "start": 55.002,
+  "end": 55.249
+ },
+ {
+  "word": "under",
+  "start": 55.289,
+  "end": 55.535
+ },
+ {
+  "word": "pines.",
+  "start": 55.575,
+  "end": 55.863
+ },
+ {
+  "word": "Seventeen",
+  "start": 55.863,
+  "end": 56.329
+ },
+ {
+  "word": "safe",
+  "start": 56.369,
+  "end": 56.601
+ },
+ {
+  "word": "years",
+  "start": 56.641,
+  "end": 56.921
+ },
+ {
+  "word": "were",
+  "start": 56.961,
+  "end": 57.194
+ },
+ {
+  "word": "history,",
+  "start": 57.234,
+  "end": 57.653
+ },
+ {
+  "word": "never",
+  "start": 57.693,
+  "end": 57.973
+ },
+ {
+  "word": "a",
+  "start": 58.013,
+  "end": 58.106
+ },
+ {
+  "word": "promise.",
+  "start": 58.146,
+  "end": 58.565
+ }
+]

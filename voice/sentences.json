@@ -1,0 +1,147 @@
+{
+ "full_duration": 58.564917,
+ "sentence_sum_raw": 69.0765,
+ "scale": 0.8478269310112702,
+ "sentences": [
+  {
+   "sentence": "Two trains survived a blizzard, then the mountain swept them away.",
+   "start": 0.0,
+   "end": 2.803,
+   "duration": 2.803,
+   "words": 11
+  },
+  {
+   "sentence": "In February nineteen ten, Wellington, Washington, sat below Windy Mountain near Stevens Pass.",
+   "start": 2.803,
+   "end": 7.138,
+   "duration": 4.335,
+   "words": 13
+  },
+  {
+   "sentence": "A passenger train and mail train, bound for Seattle, were trapped.",
+   "start": 7.138,
+   "end": 10.041,
+   "duration": 2.903,
+   "words": 11
+  },
+  {
+   "sentence": "For nine days snow fell, sometimes a foot every hour.",
+   "start": 10.041,
+   "end": 12.768,
+   "duration": 2.727,
+   "words": 10
+  },
+  {
+   "sentence": "Rotary plows fought drifts, but slides blocked track ahead and behind.",
+   "start": 12.768,
+   "end": 16.425,
+   "duration": 3.657,
+   "words": 11
+  },
+  {
+   "sentence": "Passengers slept aboard, believing the siding was safest on the mountain.",
+   "start": 16.425,
+   "end": 19.353,
+   "duration": 2.928,
+   "words": 11
+  },
+  {
+   "sentence": "Luckily, no slide had reached that siding in seventeen years.",
+   "start": 19.353,
+   "end": 22.156,
+   "duration": 2.803,
+   "words": 10
+  },
+  {
+   "sentence": "Unluckily, warm rain made snow heavy and weak.",
+   "start": 22.156,
+   "end": 24.707,
+   "duration": 2.551,
+   "words": 8
+  },
+  {
+   "sentence": "Like a wet blanket on a steep roof, one slab waited to slip.",
+   "start": 24.707,
+   "end": 28.113,
+   "duration": 3.406,
+   "words": 13
+  },
+  {
+   "sentence": "On February twenty-eighth, rain and thunder shook sleeping cars.",
+   "start": 28.113,
+   "end": 31.192,
+   "duration": 3.079,
+   "words": 9
+  },
+  {
+   "sentence": "Just after one a.m.",
+   "start": 31.192,
+   "end": 32.562,
+   "duration": 1.371,
+   "words": 4
+  },
+  {
+   "sentence": "on March first, the slab broke loose.",
+   "start": 32.562,
+   "end": 34.611,
+   "duration": 2.049,
+   "words": 7
+  },
+  {
+   "sentence": "It threw both trains one hundred fifty feet into the Tye River gorge.",
+   "start": 34.611,
+   "end": 37.791,
+   "duration": 3.179,
+   "words": 13
+  },
+  {
+   "sentence": "Snow and debris buried them forty to seventy feet deep.",
+   "start": 37.791,
+   "end": 40.568,
+   "duration": 2.778,
+   "words": 10
+  },
+  {
+   "sentence": "Rescuers dug through storm and pulled twenty-three people out alive.",
+   "start": 40.568,
+   "end": 43.723,
+   "duration": 3.154,
+   "words": 10
+  },
+  {
+   "sentence": "Ninety-six people died, in America's deadliest avalanche.",
+   "start": 43.723,
+   "end": 46.626,
+   "duration": 2.903,
+   "words": 7
+  },
+  {
+   "sentence": "The railroad built concrete snowsheds and renamed the town Tye.",
+   "start": 46.626,
+   "end": 49.755,
+   "duration": 3.129,
+   "words": 10
+  },
+  {
+   "sentence": "In nineteen twenty-nine, a new Cascade Tunnel bypassed the slope.",
+   "start": 49.755,
+   "end": 52.834,
+   "duration": 3.079,
+   "words": 10
+  },
+  {
+   "sentence": "Today the old grade is the Iron Goat Trail, quiet under pines.",
+   "start": 52.834,
+   "end": 55.863,
+   "duration": 3.029,
+   "words": 12
+  },
+  {
+   "sentence": "Seventeen safe years were history, never a promise.",
+   "start": 55.863,
+   "end": 58.565,
+   "duration": 2.702,
+   "words": 8
+  }
+ ]
+}

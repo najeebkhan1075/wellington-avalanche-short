@@ -1,0 +1,86 @@
+{
+ "duration_s": 58.565,
+ "flash": [
+  84,
+  88
+ ],
+ "fps": 30,
+ "note": "1 hook two trains below Windy Mountain, slab cracks, snowfall, 2 setting Wellington depot/hotel 1910 (flash at 84), 3 passenger + mail trains trapped, slide piles, 4 nine days snow a foot an hour, shovelling crews, 5 rotary plow spinning, slides block track ahead/behind, 6 slept aboard golden, siding believed safest, 7 luckily seventeen years / unluckily warm rain, slab creeps, 8 wet blanket on steep roof analogy, blanket slips, 9 rain and thunder golden, lightning, 10 slab breaks loose, trains swept toward gorge distant no people, snow cloud, 11 Tye River gorge buried roofs only, 12 rescuers dig, sled blankets lanterns, 13 ninety-six died memorial obelisk candles flowers mourners golden, 14 concrete snowsheds, renamed Tye, new Cascade Tunnel train emerges, 15 Iron Goat Trail, snowshed ruin, memorial marker golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 84
+  },
+  {
+   "id": 2,
+   "a": 84,
+   "b": 214
+  },
+  {
+   "id": 3,
+   "a": 214,
+   "b": 301
+  },
+  {
+   "id": 4,
+   "a": 301,
+   "b": 383
+  },
+  {
+   "id": 5,
+   "a": 383,
+   "b": 493
+  },
+  {
+   "id": 6,
+   "a": 493,
+   "b": 581
+  },
+  {
+   "id": 7,
+   "a": 581,
+   "b": 742
+  },
+  {
+   "id": 8,
+   "a": 742,
+   "b": 843
+  },
+  {
+   "id": 9,
+   "a": 843,
+   "b": 936
+  },
+  {
+   "id": 10,
+   "a": 936,
+   "b": 1134
+  },
+  {
+   "id": 11,
+   "a": 1134,
+   "b": 1217
+  },
+  {
+   "id": 12,
+   "a": 1217,
+   "b": 1312
+  },
+  {
+   "id": 13,
+   "a": 1312,
+   "b": 1399
+  },
+  {
+   "id": 14,
+   "a": 1399,
+   "b": 1585
+  },
+  {
+   "id": 15,
+   "a": 1585,
+   "b": 1757
+  }
+ ]
+}
